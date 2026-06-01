@@ -1,0 +1,20 @@
+{
+  "crons": [
+    {
+      "path": "/api/automacoes/lembretes",
+      "schedule": "0 9 * * 1"
+    },
+    {
+      "path": "/api/automacoes/relatorio-mensal",
+      "schedule": "0 8 1 * *"
+    },
+    {
+      "path": "/api/automacoes/alerta-saldo",
+      "schedule": "0 8 * * *"
+    },
+    {
+      "path": "/api/automacoes/faturas-recorrentes",
+      "schedule": "0 6 * * *"
+    }
+  ]
+}
